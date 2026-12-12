@@ -1,0 +1,144 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F4F4F4}
+body{font-family:"DejaVu Sans",Arial,sans-serif;color:#141416;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#FFFFFF 0%,#F4F4F4 45%,#D6D6D6 85%,#C4C4C4 100%)}
+.sc{position:absolute;inset:0;display:none}
+.in{position:absolute;left:70px;width:870px;text-align:center;font-weight:700;opacity:0;will-change:transform}
+.badge{position:absolute;top:270px;left:70px;width:870px;text-align:center;font-weight:700;font-size:34px;letter-spacing:6px;color:#151A33}
+.badge b{background:#141416;color:#fff;padding:12px 26px;border-radius:4px}
+.badge i{font-style:normal;color:#F07A1A;margin:0 10px}
+.big{white-space:nowrap;font-size:128px;line-height:1.05;font-weight:900;letter-spacing:-2px}
+.mid{font-size:76px;line-height:1.12;font-weight:900;letter-spacing:-1px}
+.sm{font-size:48px;line-height:1.25;font-weight:700;color:#151A33}
+.red{color:#E0283E}.blue{color:#2F6BD8}.green{color:#1E7A46}
+.hl{background:linear-gradient(transparent 55%,#FFE15A 55%);padding:0 8px}
+.card{background:#fff;border:6px solid #141416;border-radius:14px;box-shadow:12px 12px 0 #141416}
+.num{width:150px;height:150px;border-radius:50%;background:#E0283E;color:#fff;font-size:92px;font-weight:900;line-height:150px;text-align:center}
+#prog{position:absolute;left:70px;top:1500px;height:6px;background:#E0283E;width:0}
+#progbg{position:absolute;left:70px;top:1500px;height:6px;width:870px;background:#00000018}
+svg{position:absolute;left:0;top:0;overflow:visible}
+</style></head><body>
+<div id="bg"></div>
+
+<!-- S1 hook 0-4.6 -->
+<div class="sc" id="s1" data-a="0" data-b="4.6">
+  <div class="badge"><b>SEE</b><i>·</i>STUDY METHOD</div>
+  <div class="in" data-t="0.1" style="top:430px"><div class="big">Studied</div></div>
+  <div class="in" data-t="0.45" style="top:560px"><div class="big">3 times.</div></div>
+  <div class="in" data-t="1.6" style="top:760px"><div class="big red">Still blank?</div></div>
+  <div class="in" data-t="0.7" style="top:1010px;height:300px">
+    <div class="card" style="width:560px;height:300px;margin:0 auto;position:relative">
+      <div style="position:absolute;left:36px;top:34px;font-size:40px;color:#888">Science · SEE</div>
+      <div id="t1" style="position:absolute;left:36px;top:110px;font-size:100px;color:#1E7A46;letter-spacing:14px">&#10003;</div>
+      <div id="t2" style="position:absolute;left:190px;top:110px;font-size:100px;color:#1E7A46">&#10003;</div>
+      <div id="t3" style="position:absolute;left:340px;top:110px;font-size:100px;color:#1E7A46">&#10003;</div>
+    </div>
+  </div>
+  <div id="whiteout" style="position:absolute;inset:0;background:#fff;opacity:0"></div>
+</div>
+
+<!-- S2 problem 4.6-11 -->
+<div class="sc" id="s2" data-a="4.6" data-b="11">
+  <div class="badge"><b>SEE</b><i>·</i>STUDY METHOD</div>
+  <div class="in" data-t="0.1" style="top:520px"><div class="mid">The problem is</div></div>
+  <div class="in" data-t="0.5" style="top:640px"><div class="big" style="position:relative;display:inline-block;font-size:104px">not studying.<svg id="strike" width="740" height="40" style="left:0;top:48px"><path id="strikep" d="M0 20 L740 20" stroke="#E0283E" stroke-width="14" fill="none" stroke-linecap="round"/></svg></div></div>
+  <div class="in" data-t="2.6" style="top:880px"><div class="mid">It&#8217;s the <span class="hl">method.</span></div></div>
+  <div class="in" data-t="4.2" style="top:1150px"><div class="sm">Learning science calls it</div><div class="big blue" style="margin-top:14px">RECALL</div></div>
+</div>
+
+<!-- S3 compare 11-17 -->
+<div class="sc" id="s3" data-a="11" data-b="17">
+  <div class="badge"><b>SEE</b><i>·</i>STUDY METHOD</div>
+  <div class="in" data-t="0.1" style="top:430px"><div class="mid">Two different things</div></div>
+  <div class="in" data-t="0.7" style="top:640px;left:70px;width:410px"><div class="card" style="padding:40px 20px"><div style="font-size:90px">&#128064;</div><div class="mid" style="font-size:56px;margin-top:16px">Looking at the book</div></div></div>
+  <div class="in" data-t="1.6" style="top:640px;left:530px;width:410px"><div class="card" style="padding:40px 20px;border-color:#E0283E;box-shadow:12px 12px 0 #E0283E"><div style="font-size:90px">&#129504;</div><div class="mid red" style="font-size:56px;margin-top:16px">Pulling it from memory</div></div></div>
+  <div class="in" data-t="3.2" style="top:1180px"><div class="sm">Only the second one<br>shows up in the exam hall.</div></div>
+</div>
+
+<!-- S4 steps 17-37 : 4 steps x 5s -->
+<div class="sc" id="s4a" data-a="17" data-b="21.8"><div class="badge"><b>STEP</b><i>·</i>1 OF 4</div>
+  <div class="in" data-t="0.1" style="top:480px;left:465px;width:150px"><div class="num">1</div></div>
+  <div class="in" data-t="0.4" style="top:700px"><div class="big">Close<br>the book.</div></div>
+  <div class="in" data-t="1.4" style="top:1100px"><div class="sm">Really close it.</div></div>
+  <div id="bookclose" class="in" data-t="0.6" style="top:1250px"><div style="font-size:150px">&#128213;</div></div></div>
+<div class="sc" id="s4b" data-a="21.8" data-b="27.4"><div class="badge"><b>STEP</b><i>·</i>2 OF 4</div>
+  <div class="in" data-t="0.1" style="top:480px;left:465px;width:150px"><div class="num">2</div></div>
+  <div class="in" data-t="0.4" style="top:700px"><div class="mid">Blank page.<br>Write what<br>you remember.</div></div>
+  <div class="in" data-t="1.4" style="top:1130px"><div class="card" style="width:640px;height:230px;margin:0 auto;background:#FFFDF7;text-align:left;padding:30px 36px;font-size:44px;color:#17357E;font-weight:400">Force changes direction&#8230;<br><span id="pen" style="opacity:0">velocity changes too</span></div></div></div>
+<div class="sc" id="s4c" data-a="27.4" data-b="33.4"><div class="badge"><b>STEP</b><i>·</i>3 OF 4</div>
+  <div class="in" data-t="0.1" style="top:480px;left:465px;width:150px"><div class="num">3</div></div>
+  <div class="in" data-t="0.4" style="top:700px"><div class="mid">Where you get<br>stuck is your<br><span class="red">gap.</span></div></div>
+  <div class="in" data-t="2.4" style="top:1180px"><div class="sm">Check only that part<br>in the book.</div></div></div>
+<div class="sc" id="s4d" data-a="33.4" data-b="38"><div class="badge"><b>STEP</b><i>·</i>4 OF 4</div>
+  <div class="in" data-t="0.1" style="top:480px;left:465px;width:150px"><div class="num">4</div></div>
+  <div class="in" data-t="0.4" style="top:700px"><div class="big">Tomorrow,<br>once more.</div></div>
+  <div class="in" data-t="1.6" style="top:1150px"><div class="sm">Spacing makes it stick.</div></div></div>
+
+<!-- S5 trap 38-45 -->
+<div class="sc" id="s5" data-a="38" data-b="45">
+  <div class="badge"><b>EXAM</b><i>·</i>TRAP</div>
+  <div class="in" data-t="0.1" style="top:430px"><div class="sm">Biggest mistake</div></div>
+  <div class="in" data-t="0.5" style="top:520px"><div class="big red" style="font-size:112px">Highlighting</div></div>
+  <div class="in" data-t="1.2" style="top:760px"><div class="card" style="width:760px;height:340px;margin:0 auto;text-align:left;padding:40px;font-size:46px;font-weight:400;line-height:1.5;background:#FFFDF7"><span class="hl">Force is a push or a pull.</span><br><span class="hl">Velocity has direction.</span><br><span class="hl">Speed has no direction.</span></div></div>
+  <div class="in" data-t="3.0" style="top:1180px"><div class="mid">Colour <span class="red">&#8800;</span> memory</div></div>
+  <div id="stamp" class="in" data-t="3.8" style="top:1010px;left:360px;width:560px;transform-origin:center"><div style="border:10px solid #E0283E;color:#E0283E;font-size:70px;font-weight:900;padding:6px 20px;display:inline-block;transform:rotate(-8deg);background:#ffffffcc">NOT RECALL</div></div>
+</div>
+
+<!-- S6 your turn 45-53 -->
+<div class="sc" id="s6" data-a="45" data-b="53">
+  <div class="badge"><b>YOU</b><i>·</i>TRY</div>
+  <div class="in" data-t="0.1" style="top:430px"><div class="big" style="font-size:100px">Pause.<br>Close the book.</div></div>
+  <div class="in" data-t="1.0" style="top:800px"><div class="sm">Recall <b class="red">3 points</b><br>from today&#8217;s Science topic.</div></div>
+  <div class="in" data-t="1.4" style="top:1000px;left:290px;width:500px;height:480px">
+    <svg width="500" height="500"><circle cx="250" cy="250" r="210" fill="none" stroke="#00000020" stroke-width="26"/><circle id="ring" cx="250" cy="250" r="210" fill="none" stroke="#E0283E" stroke-width="26" stroke-linecap="round" transform="rotate(-90 250 250)" stroke-dasharray="1319.5" stroke-dashoffset="0"/></svg>
+    <div id="cd" style="position:absolute;left:0;top:140px;width:500px;font-size:190px;font-weight:900">20</div>
+  </div>
+</div>
+
+<!-- S7 CTA 53-60 -->
+<div class="sc" id="s7" data-a="53" data-b="60.5">
+  <div class="in" data-t="0.1" style="top:430px"><div class="big" style="font-size:96px">Save this reel.</div></div>
+  <div class="in" data-t="0.8" style="top:600px"><div class="big red" style="font-size:84px">Send it to a friend.</div></div>
+  <div class="in" data-t="1.4" style="top:900px"><div class="sm">Before the exam.</div></div>
+  <div class="in" data-t="2.4" style="top:1050px"><div class="card" style="padding:34px 20px"><div style="font-size:44px;font-weight:700;color:#151A33">Free SEE practice questions</div><div style="font-size:52px;font-weight:900;margin-top:10px">shikshaxnepal.com</div><div style="font-size:34px;font-weight:400;margin-top:8px;color:#666">link in bio</div></div></div>
+  <div class="in" data-t="3.4" style="top:1330px"><span style="display:inline-block;background:#141416;color:#fff;font-size:44px;font-weight:900;padding:12px 26px;border-radius:6px;letter-spacing:2px">Shiksha<span style="color:#F07A1A">X</span> Nepal</span></div>
+</div>
+
+<div id="progbg"></div><div id="prog"></div>
+<script>
+const ex=x=>x<=0?0:x>=1?1:(1-Math.pow(2,-10*x))/(1-1/1024);
+const exIn=x=>x<=0?0:x>=1?1:Math.pow(2,10*(x-1))*(1-1/1024)+1/1024*0;
+const sp=x=>{if(x<=0)return 0;if(x>=1)return 1;return 1-Math.exp(-5.2*x)*Math.cos(14*x)};
+const sc=[...document.querySelectorAll('.sc')].map(e=>({e,a:+e.dataset.a,b:+e.dataset.b,ins:[...e.querySelectorAll('.in')]}));
+window.DUR=60.5;
+const $=id=>document.getElementById(id);
+window.seek=t=>{
+  $('prog').style.width=870*Math.min(1,t/DUR)+'px';
+  for(const s of sc){
+    const on=t>=s.a&&t<s.b; s.e.style.display=on?'block':'none'; if(!on)continue;
+    const lt=t-s.a, out=s.b-t, ek=out<0.28?exIn(1-out/0.28):0;   // exit
+    for(const el of s.ins){
+      const k=ex((lt-(+el.dataset.t))/0.55), p=sp((lt-(+el.dataset.t))/0.7);
+      const vis=Math.min(1,k*1.6)*(1-ek);
+      const sc_=0.9+0.1*Math.min(1.08,p)-0.08*ek;
+      el.style.opacity=vis;
+      el.style.transform=`translateY(${34*(1-k)+14*ek}px) scale(${sc_})`;
+      el.style.filter=`blur(${12*(1-k)+12*ek}px)`;
+    }
+  }
+  // S1 ticks and whiteout
+  const l1=t; [['t1',1.1],['t2',1.5],['t3',1.9]].forEach(([id,t0])=>{const k=sp((l1-t0)/0.5);$(id).style.opacity=Math.min(1,k*2);$(id).style.transform=`scale(${0.5+0.5*k})`});
+  const w=Math.max(0,Math.min(1,(t-3.3)/0.8)), wo=Math.max(0,Math.min(1,(4.6-t)/0.28));
+  $('whiteout').style.opacity=t<4.6?Math.min(w,wo<1?wo:1)*0.9:0;
+  // S2 strike draw
+  const sk=ex((t-4.6-1.4)/0.5); $('strikep').setAttribute('stroke-dasharray',740); $('strikep').setAttribute('stroke-dashoffset',740*(1-sk));
+  // S4b pen
+  const pk=ex((t-21.8-2.4)/0.9); $('pen').style.opacity=pk; $('pen').style.display='inline';
+  // S6 ring + countdown
+  const rk=Math.max(0,Math.min(1,(t-45-1.6)/5.6)); $('ring').setAttribute('stroke-dashoffset',1319.5*rk); $('cd').textContent=Math.max(0,Math.ceil(20*(1-rk)));
+  // stamp slam
+  const st=$('stamp'); const sk2=(t-38-3.8); if(sk2>0&&sk2<0.3){st.firstElementChild.style.transform=`rotate(-8deg) scale(${1.7-0.7*ex(sk2/0.3)})`}else if(sk2>=0.3){st.firstElementChild.style.transform='rotate(-8deg)'}
+};
+window.READY=true;
+</script></body></html>
